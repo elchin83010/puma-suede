@@ -227,3 +227,9 @@ blockquote { font: 800 clamp(22px, 3.4vw, 49px)/1.2 Barlow, sans-serif; text-tra
   .bond__artist { left: 0; top: calc(463 * var(--u)); width: calc(310 * var(--u)); font-size: max(12px, calc(13 * var(--u))); }
   .bond__artist h3 { margin-bottom: calc(12 * var(--u)); }
 }
+
+.custom-text {
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+}
+
